@@ -21,7 +21,7 @@ https://unlimited1-saopaulo.dps.live/perfiltv/perfiltv.smil/playlist.m3u8
 https://www.youtube.com/watch?v=FEWZjXJ7M0c
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/C5N_2017_Alternate.svg/3840px-C5N_2017_Alternate.svg.png" group-title="Noticias", C5N
-https://www.youtube.com/watch?v=rZtTUCxpPuI
+http://190.7.19.197:9000/play/a040/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a5/IPNoticias_2023.svg/revision/latest/scale-to-width-down/1000?cb=20230821192843" group-title="Noticias", Argentina 12
 https://www.youtube.com/c/IPNoticiasEnVivo/live
@@ -41,7 +41,7 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 # General
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png" group-title="General/Abierta", Telefe
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/1172.m3u8
+http://181.224.255.210:8001/play/a0q5
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEUxd6vjCPiTZWnhGdbdAMoqNTZGbzvCHO1A&usqp=CAU" group-title="General/Abierta", El Trece 
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
@@ -53,7 +53,7 @@ http://45.188.229.33:8000/play/a1a5/index.m3u8?hls
 https://g4.mc-hor.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-20001_all/playlist.m3u8?PlaylistM3UCL
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Logotipo_de_America_TV.svg/3840px-Logotipo_de_America_TV.svg.png" group-title="General/Abierta", América TV
-http://streamingtv.vip:8080/live/FloG/6bZbebSYJrwz/81283.m3u
+https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-logo="https://files.catbox.moe/ql9rbg.png" group-title="General/Abierta", Canal de la Ciudad
 https://g3.proy-slo.transport.edge-access.net/a06/ngrp:gcba_video4-100042_all/Playlist.m3u8?sense=true
@@ -126,7 +126,7 @@ https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?
 https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/51JUleZptpL.png" group-title="España", Cocina España
-http://streamingtv.vip:8080/live/FloG/6bZbebSYJrwz/316458.m3u
+http://elpapanatas.space:8080/California2/Elsalvador2/245727
 
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKb6DZpbxOMbN_VANCdenLck4ceg7gxMk5tnkjmM=s200" group-title="España", Andalucia Cocina
 https://cloud.fastchannel.es/mic/manifiest/hls/acocina/acocina.m3u8
