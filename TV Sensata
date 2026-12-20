@@ -24,7 +24,7 @@ https://www.youtube.com/watch?v=FEWZjXJ7M0c
 http://190.7.19.197:9000/play/a040/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a5/IPNoticias_2023.svg/revision/latest/scale-to-width-down/1000?cb=20230821192843" group-title="Noticias", Argentina 12
-https://www.youtube.com/c/IPNoticiasEnVivo/live
+https://www.youtube.com/watch?v=21UP3XoRIBU
 
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/a-/AAuE7mAuXDwiY8UPwtAHrGXTXkAxBjdRqws2MJIN2A=s900-mo-c-c0xffffffff-rj-k-no" group-title="Noticias", El Destape 
 https://www.youtube.com/c/eldestapetv/live
@@ -41,7 +41,7 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 # General
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png" group-title="General/Abierta", Telefe
-http://181.224.255.210:8001/play/a0q5
+https://www.mitelefe.com/telefe-en-vivo
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEUxd6vjCPiTZWnhGdbdAMoqNTZGbzvCHO1A&usqp=CAU" group-title="General/Abierta", El Trece 
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
